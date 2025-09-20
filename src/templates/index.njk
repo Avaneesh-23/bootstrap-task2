@@ -1,0 +1,37 @@
+{% extends "base.njk" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="container">
+    <h1 class="display-4">Build fast & beautiful UI with Bootstrap 5</h1>
+    <p class="lead">Remixed components: navbar, cards, carousel, forms, modals, offcanvas — fully responsive.</p>
+    <p><a class="btn btn-glow btn-lg" href="about.html">Explore Services</a> <a class="btn btn-outline-light btn-lg" href="contact.html">Get In Touch</a></p>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <h2 class="mb-4">Features</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="glass-card p-4">
+          <h5>Fast</h5>
+          <p>Optimized components and minimal CSS for speed.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="glass-card p-4">
+          <h5>Modern</h5>
+          <p>Glassmorphism, gradients and subtle animations.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="glass-card p-4">
+          <h5>Reliable</h5>
+          <p>Bootstrap grid and utilities guarantee responsiveness.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

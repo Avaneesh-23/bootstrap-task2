@@ -1,0 +1,42 @@
+{% extends "base.njk" %}
+{% block title %}Contact{% endblock %}
+{% block content %}
+<section class="py-5">
+  <div class="container">
+    <h1>Contact Us</h1>
+    <form id="contactForm" class="row g-3" novalidate>
+      <div class="col-md-6">
+        <label class="form-label">Full name</label>
+        <input id="name" name="name" class="form-control" required />
+        <div class="invalid-feedback">Please enter your name.</div>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Email</label>
+        <input id="email" type="email" name="email" class="form-control" required />
+        <div class="invalid-feedback">Please enter a valid email.</div>
+      </div>
+      <div class="col-12">
+        <label class="form-label">Subject</label>
+        <input id="subject" name="subject" class="form-control" required />
+        <div class="invalid-feedback">Please enter a subject.</div>
+      </div>
+      <div class="col-12">
+        <label class="form-label">Message</label>
+        <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+        <div class="invalid-feedback">Please enter your message.</div>
+      </div>
+      <div class="col-12">
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <button type="button" id="saveLocalBtn" class="btn btn-secondary">Save Locally</button>
+      </div>
+    </form>
+
+    <hr class="my-5" />
+
+    <h5>Contact Info</h5>
+    <p>Email: avaneesh2523@gmail.com</p>
+    <p>We usually respond within 24 hours.</p>
+    <button id="viewSubmissionsBtn" class="btn btn-outline-dark">View Submissions</button>
+  </div>
+</section>
+{% endblock %}

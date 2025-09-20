@@ -1,0 +1,27 @@
+{% extends "base.njk" %}
+{% block title %}About{% endblock %}
+{% block content %}
+<section class="hero-sm">
+  <div class="container">
+    <h1>About Us</h1>
+    <p>We design responsive, polished UI using Bootstrap 5 components.</p>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <h2>Our Services</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="glass-card p-4"><h5>UI Design</h5><p>Build visually appealing layouts using Bootstrap patterns.</p></div>
+      </div>
+      <div class="col-md-4">
+        <div class="glass-card p-4"><h5>Responsive Development</h5><p>Mobile-first, accessible and tested on multiple breakpoints.</p></div>
+      </div>
+      <div class="col-md-4">
+        <div class="glass-card p-4"><h5>Component Remixing</h5><p>Combine navbars, cards, carousels, forms, modals and more.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

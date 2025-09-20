@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MyWebsite - Home</title>
+  <meta name="description" content="Bootstrap site migrated to Nunjucks + Vite" />
+  <meta name="author" content="Avaneesh M" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">MyWebsite</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About / Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <button class="btn btn-outline-primary ms-3" data-bs-toggle="modal" data-bs-target="#newsletterModal">Subscribe</button>
+    </div>
+  </div>
+</nav>
+
+
+<section class="hero">
+  <div class="container">
+    <h1 class="display-4">Build fast & beautiful UI with Bootstrap 5</h1>
+    <p class="lead">Remixed components: navbar, cards, carousel, forms, modals, offcanvas — fully responsive.</p>
+    <p><a class="btn btn-glow btn-lg" href="about.html">Explore Services</a> <a class="btn btn-outline-light btn-lg" href="contact.html">Get In Touch</a></p>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <h2 class="mb-4">Features</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="glass-card p-4">
+          <h5>Fast</h5>
+          <p>Optimized components and minimal CSS for speed.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="glass-card p-4">
+          <h5>Modern</h5>
+          <p>Glassmorphism, gradients and subtle animations.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="glass-card p-4">
+          <h5>Reliable</h5>
+          <p>Bootstrap grid and utilities guarantee responsiveness.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Newsletter modal (keeps behavior similar to Task1) -->
+<div class="modal fade" id="newsletterModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3">
+      <div class="modal-header"><h5 class="modal-title">Subscribe</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body">
+        <form id="subscribeForm">
+          <div class="mb-3"><label class="form-label">Email</label><input name="subEmail" class="form-control" required></div>
+          <button class="btn btn-glow">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Thanks modal -->
+<div class="modal fade" id="thanksModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-4">
+      <div class="modal-body text-center"><h5>Thanks!</h5><p>Your request was recorded.</p><button class="btn btn-primary" data-bs-dismiss="modal">OK</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- Submissions modal -->
+<div class="modal fade" id="submissionsModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content p-3">
+      <div class="modal-header"><h5 class="modal-title">Saved Submissions</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body"><pre id="submissionsPre" style="white-space:pre-wrap;"></pre></div>
+      <div class="modal-footer"><button id="clearSubmissionsBtn" class="btn btn-danger">Clear</button><button class="btn btn-secondary" data-bs-dismiss="modal">Close</button></div>
+    </div>
+  </div>
+</div>
+
+<footer class="py-4 text-center bg-light">
+  <div class="container"><small>© 2025 MyWebsite</small></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./assets/js/script.js"></script>
+</body>
+</html>
